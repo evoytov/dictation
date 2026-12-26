@@ -1,0 +1,2 @@
+# для сборки exe: python build_exe.py (нужен Inno Setup для install.iss)
+pyinstaller>=6

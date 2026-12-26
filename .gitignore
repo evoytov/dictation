@@ -1,0 +1,20 @@
+# окружение и сборочные артефакты
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+dist_installer/
+*.spec
+
+# CUDA-библиотеки (737 МБ) — не для git, кладутся рядом с exe при сборке
+cuda/
+
+# локальные данные, логи, очереди
+config.json
+requests/
+*.log
+
+# тестовый звук — генерируется gen_test_voice.py
+test_speech*.wav
